@@ -1,0 +1,4 @@
+interface:
+  display_name: "Applied Math Derivation"
+  short_description: "Create md+pdf derivation reports from English applied-math PDFs"
+  default_prompt: "Use $applied-math-paper-derivation to read this English applied-math PDF, create a sibling output folder, write report.tex, render report.pdf, and write a matching report.md with LaTeX math."
